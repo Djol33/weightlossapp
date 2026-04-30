@@ -1,0 +1,1196 @@
+@font-face {
+  font-family: Lato;
+  src: url("../fonts/Lato-Regular.ttf");
+}
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: Lato;
+}
+
+#overlay {
+  width: 100vw;
+  height: 100vh;
+  background-color: hsla(104, 3%, 50%, 0.6);
+  overflow: hidden;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+}
+#overlay #wrapoverlay {
+  background-color: #ffffff;
+  width: -moz-fit-content;
+  width: fit-content;
+  padding: 40px;
+  box-sizing: border-box;
+  border-radius: 30px;
+}
+#overlay .weightchange {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+#overlay .weightchange h3 {
+  text-align: center;
+  margin-bottom: 6px;
+}
+#overlay .weightchange #updateWeight #weight {
+  width: 100%;
+  border-radius: 25px;
+  border: 1px solid back;
+  height: 25px;
+  border: 1px solid #444444;
+  text-align: center;
+}
+#overlay .weightchange #updateWeight #btnHolder {
+  margin-top: 12px;
+}
+#overlay .weightchange #updateWeight #btnHolder #submit {
+  border-radius: 25px;
+  box-sizing: border-box;
+  border: 3px solid #0a5c01;
+  color: #0a5c01;
+  padding: 2px 6px;
+  font-size: 1.2rem;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-right: 10px;
+}
+#overlay .weightchange #updateWeight #btnHolder #close {
+  border-radius: 25px;
+  box-sizing: border-box;
+  border: 3px solid #a80000;
+  color: #a80000;
+  padding: 2px 6px;
+  font-size: 1.2rem;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+#error, #success {
+  margin: 20px 0px;
+  width: 100%;
+  box-sizing: border-box;
+  border: 2px solid #ffc4c9;
+  box-sizing: border-box;
+  border-radius: 20px;
+  padding: 5px;
+}
+#error ul, #success ul {
+  list-style-position: inside;
+}
+#error ul li, #success ul li {
+  margin-top: 4px;
+}
+
+#success {
+  background-color: #9fff6e;
+  color: #0a5c01;
+}
+
+#error {
+  background-color: #f8d7da;
+  color: #a80000;
+}
+
+a#link {
+  color: #0a5c01;
+  display: block;
+  text-align: center;
+  margin: 5px auto;
+}
+
+body {
+  background-color: #ededed !important;
+}
+
+html {
+  font-size: 16px;
+}
+
+#registration h1, #loginwrap h1, #addMealWrap h1 {
+  font-size: 1.8rem;
+  margin: 20px auto;
+  text-align: center;
+}
+#registration form, #loginwrap form, #addMealWrap form {
+  width: 20%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#registration form label, #loginwrap form label, #addMealWrap form label {
+  margin-top: 12px;
+}
+#registration form input, #loginwrap form input, #addMealWrap form input {
+  text-align: center;
+  margin-top: 6px;
+  border-radius: 20px;
+  padding: 5px;
+  box-sizing: border-box;
+  border: 1px solid gray;
+  width: 100%;
+}
+#registration form #holdButtons a, #loginwrap form #holdButtons a, #addMealWrap form #holdButtons a {
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+}
+#registration form #holdButtons input, #loginwrap form #holdButtons input, #addMealWrap form #holdButtons input {
+  margin-top: 10px;
+  box-sizing: border-box;
+  border: 3px solid #0a5c01;
+  color: #0a5c01;
+  padding: 2px 6px;
+  font-size: 1.2rem;
+  background-color: transparent;
+  cursor: pointer;
+}
+#registration form input[type=submit], #loginwrap form input[type=submit], #addMealWrap form input[type=submit] {
+  margin-top: 10px;
+  box-sizing: border-box;
+  border: 3px solid #0a5c01;
+  color: #0a5c01;
+  padding: 2px 6px;
+  font-size: 1.2rem;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+#dailycaloriewrap #chart {
+  text-align: center;
+}
+#dailycaloriewrap h1, #dailycaloriewrap h2 {
+  font-size: 1.8rem;
+  margin: 20px auto;
+  text-align: center;
+}
+#dailycaloriewrap h2 {
+  font-size: 1.2rem;
+}
+#dailycaloriewrap p {
+  text-align: center;
+  font-size: 1.2rem;
+}
+#dailycaloriewrap table {
+  margin: 0px auto;
+  border: 1px solid #444444;
+  border-radius: 20px 20px 0px 0px;
+  overflow: hidden;
+}
+#dailycaloriewrap table thead {
+  color: #0a5c01;
+  background-color: #9fff6e;
+}
+#dailycaloriewrap table thead, #dailycaloriewrap table tbody {
+  border: 1px solid #444444;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+#dailycaloriewrap table thead tr, #dailycaloriewrap table tbody tr {
+  border-radius: 20px;
+  border-radius: 20px 0px 0px 20px;
+  width: -moz-fit-content;
+  width: fit-content;
+  border: 1px solid #444444;
+  padding: 5px;
+  box-sizing: border-box;
+}
+#dailycaloriewrap table thead tr th, #dailycaloriewrap table tbody tr th {
+  border-radius: 20px;
+  width: -moz-fit-content;
+  width: fit-content;
+  border: 1px solid #444444;
+  padding: 5px;
+  box-sizing: border-box;
+  text-align: center;
+}
+#dailycaloriewrap table thead tr td, #dailycaloriewrap table tbody tr td {
+  width: -moz-fit-content;
+  width: fit-content;
+  border: 1px solid #444444;
+  padding: 5px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+#dietwrapper {
+  box-sizing: border-box;
+  padding: 30px;
+}
+#dietwrapper h1 {
+  font-size: 1.5rem;
+  color: #0a5c01;
+  text-decoration: underline;
+  margin: 25px 0px;
+}
+#dietwrapper h1#title {
+  font-size: 2.4rem;
+}
+#dietwrapper #description {
+  box-sizing: border-box;
+  padding: 20px;
+  border-radius: 20px;
+  width: 50%;
+  background-color: #9fff6e;
+}
+#dietwrapper #description p {
+  margin: 10px;
+}
+#dietwrapper ul {
+  list-style-type: circle;
+}
+#dietwrapper ul li {
+  margin-top: 4px;
+  font-size: 1.2rem;
+  list-style-type: disc;
+}
+#dietwrapper form#zapocni_dijetu input[type=submit] {
+  font-size: 1.3rem;
+  margin: 20px 0px;
+  border: 0px transparent;
+  border-radius: 20px;
+  box-sizing: border-box;
+  padding: 20px;
+  color: #9fff6e;
+  background-color: #0a5c01;
+}
+#dietwrapper form#obustavi_dijetu input[type=submit] {
+  font-size: 1.3rem;
+  margin: 20px 0px;
+  border: 0px transparent;
+  border-radius: 20px;
+  box-sizing: border-box;
+  padding: 20px;
+  color: #ededed;
+  background-color: #a80000;
+}
+
+.bar {
+  fill: steelblue;
+}
+
+.bar:hover {
+  fill: orange;
+}
+
+.axis text {
+  font-size: 12px;
+}
+
+#userProfile {
+  box-sizing: border-box;
+  padding: 30px;
+}
+#userProfile h1 {
+  color: #0a5c01;
+  text-decoration: underline;
+}
+#userProfile #weeklyCalorie {
+  width: 80%;
+  margin: 30px auto;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+#userProfile #weeklyCalorie #col {
+  display: flex;
+  flex-direction: column-reverse;
+  text-align: center;
+}
+#userProfile #weight {
+  margin: 30px auto;
+  width: 80%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+#userProfile #weight #current {
+  background-color: #9fff6e;
+  color: #0a5c01;
+  width: 362px;
+  height: 362px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-evenly;
+  border-radius: 30px;
+}
+#userProfile #weight #current h2 {
+  font-size: 1.5rem;
+}
+#userProfile #weight #current p {
+  font-size: 1.3rem;
+}
+#userProfile #weight #chart {
+  padding: 28px;
+  border-radius: 30px;
+  border: 2px solid #0a5c01;
+}
+#userProfile #images {
+  width: 40%;
+  height: -moz-max-content;
+  height: max-content;
+  border: 1px solid #444444;
+  border-radius: 25px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+#userProfile #images h1#image_title {
+  text-align: center;
+  padding: 10px;
+  box-sizing: border-box;
+  width: 100%;
+  border-bottom: 1px solid #444444;
+  text-decoration: none;
+}
+#userProfile #images #image {
+  height: -moz-fit-content;
+  height: fit-content;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  overflow: hidden;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+#userProfile #images #image img {
+  flex: 1 1 30%; /* Adjust the percentage to fit your layout needs */
+  max-width: 30%; /* Ensure images don't overflow */
+  height: auto; /* Maintain aspect ratio */
+  box-sizing: border-box; /* Include padding and border in element's total width and height */
+  margin: 5px; /* Optional: add margin for spacing between images */
+}
+
+#carouselExampleAutoplaying .carousel-inner {
+  max-height: 600px;
+  height: -moz-fit-content;
+  height: fit-content;
+}
+
+#onama {
+  box-sizing: border-box;
+  padding: 30px 30px 0px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+#onama #onamatekst h2 {
+  font-size: 2.4rem;
+}
+
+#recept {
+  padding: 2rem;
+  box-sizing: border-box;
+}
+#recept .slika {
+  background-position: center;
+}
+#recept #naziv_recepta {
+  margin: 1rem 0px;
+  font-size: 3rem;
+  width: -moz-fit-content;
+  width: fit-content;
+  border-bottom: 3px solid black;
+}
+#recept h2 {
+  margin: 1rem 0px;
+  font-size: 2rem;
+}
+#recept #datum {
+  color: #444444;
+  font-size: 1.2rem;
+}
+#recept ul {
+  box-sizing: border-box;
+  padding: 0px 3rem;
+}
+#recept ul li {
+  font-size: 1.6rem;
+}
+#recept #opis {
+  font-size: 1.6rem;
+}
+
+#pocetnarecept h1 {
+  text-align: center;
+  padding: 25px;
+}
+#pocetnarecept #recepti_home {
+  padding: 25px;
+  box-sizing: border-box;
+  display: flex;
+  height: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+#pocetnarecept #recepti_home .card_recept {
+  width: 18%;
+  padding: 25px;
+  background-color: white;
+  border-radius: 25px;
+}
+#pocetnarecept #recepti_home .card_recept .recept_image {
+  height: 200px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 100%;
+}
+#pocetnarecept #recepti_home .card_recept a {
+  color: black;
+  text-decoration: none;
+}
+#pocetnarecept #recepti_home .card_recept a:hover {
+  cursor: pointer;
+}
+#pocetnarecept #recepti_home .card_recept a h2 {
+  margin-bottom: 0px;
+  margin-top: 5px;
+  text-align: center;
+  font-size: 1.4rem;
+  word-wrap: break-word;
+}
+
+header {
+  width: 100%;
+  padding: 0px 25px;
+  box-sizing: border-box;
+  height: -moz-fit-content;
+  height: fit-content;
+  background-color: #0a5c01;
+}
+header ul {
+  list-style-type: none;
+  margin-bottom: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: -moz-fit-content;
+  width: fit-content;
+  height: 50px;
+  height: -moz-fit-content;
+  height: fit-content;
+  box-sizing: border-box;
+  padding: 0px 10px;
+}
+header ul li {
+  display: block;
+  width: -moz-fit-content;
+  width: fit-content;
+  position: relative;
+  height: 100%;
+  width: 100%;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 10px;
+  box-sizing: border-box;
+  height: 70px;
+}
+header ul li a {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0px 30px;
+  box-sizing: border-box;
+  text-decoration: none;
+  color: #ededed;
+  height: 50px;
+  box-sizing: border-box;
+}
+header ul li a img {
+  width: auto;
+  height: 50px;
+}
+header ul li ul {
+  width: 100%;
+  z-index: 5;
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: white;
+  border-radius: 0px 0px 20px 20px;
+  flex-direction: column;
+  padding: 0px;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+header ul li ul li {
+  display: block;
+}
+header ul li ul li:hover {
+  background-color: #f2f2f2;
+}
+header ul li ul li a {
+  text-align: center;
+  text-wrap: wrap;
+  padding: 10px 0px;
+  width: 100%;
+  color: #444444;
+  display: flex;
+  text-wrap: wrap;
+}
+
+#add_recept_holder {
+  height: -moz-fit-content;
+  height: fit-content;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#add_recept_holder form {
+  width: 700px;
+}
+#add_recept_holder form textarea {
+  width: 100%;
+  height: 200px;
+  padding: 20px;
+  box-sizing: border-box;
+  border-radius: 25px;
+}
+#add_recept_holder form label {
+  display: block;
+  text-align: center;
+  margin-bottom: 6px;
+}
+#add_recept_holder form input[type=text], #add_recept_holder form input[type=number] {
+  display: block;
+  margin: 9px auto;
+  border-radius: 25px;
+  padding: 5px;
+  box-sizing: border-box;
+  text-align: center;
+  border: 1px solid #444444;
+}
+#add_recept_holder form #controlSlikaSub {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 12px;
+}
+#add_recept_holder form #controlSlikaSub #submitSlika, #add_recept_holder form #controlSlikaSub input[type=submit] {
+  box-sizing: border-box;
+  border: 3px solid #0a5c01;
+  color: #0a5c01;
+  padding: 2px 6px;
+  font-size: 1.2rem;
+  background-color: transparent;
+  cursor: pointer;
+  border-radius: 25px;
+  width: -moz-fit-content;
+  width: fit-content;
+  background-color: transparent;
+  display: block;
+}
+#add_recept_holder form #controlSlikaSub input[type=file] {
+  display: none;
+}
+#add_recept_holder form #recipe-name {
+  width: 400px;
+}
+#add_recept_holder form #ingredients-container label {
+  display: block;
+  text-align: center;
+  margin-bottom: 6px;
+}
+#add_recept_holder form #ingredients-container .ingredient-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: row;
+}
+#add_recept_holder form #ingredients-container .ingredient-group input {
+  display: block;
+  width: 40%;
+  margin: 9px auto;
+}
+#add_recept_holder form #ingredients-container .ingredient-group span, #add_recept_holder form #ingredients-container .ingredient-group p {
+  display: block;
+  cursor: pointer;
+}
+
+#editrec {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  justify-content: center;
+}
+#editrec #controlSlikaSub #slika input[type=file] {
+  display: none !important;
+}
+#editrec .form-group, #editrec form {
+  width: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#editrec .form-group h1, #editrec form h1 {
+  margin-bottom: 12px;
+}
+#editrec .form-group table tr, #editrec form table tr {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: row;
+}
+#editrec .form-group table tr td, #editrec form table tr td {
+  margin: 3px 6px;
+}
+#editrec .form-group form, #editrec form form {
+  width: -moz-fit-content;
+  width: fit-content;
+}
+#editrec .form-group input[type=text], #editrec .form-group input[type=number], #editrec .form-group textarea, #editrec form input[type=text], #editrec form input[type=number], #editrec form textarea {
+  text-align: center;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  border-radius: 25px;
+  padding: 6px;
+  box-sizing: border-box;
+  border: 1px solid #444444;
+}
+#editrec .form-group input[type=submit], #editrec form input[type=submit] {
+  box-sizing: border-box;
+  border: 3px solid #0a5c01;
+  color: #0a5c01;
+  padding: 2px 6px;
+  font-size: 1.2rem;
+  background-color: transparent;
+  cursor: pointer;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  border-radius: 25px;
+}
+#editrec #slika #submitSlika {
+  box-sizing: border-box;
+  border: 3px solid #0a5c01;
+  color: #0a5c01;
+  padding: 2px 6px;
+  font-size: 1.2rem;
+  background-color: transparent;
+  cursor: pointer;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  border-radius: 25px;
+}
+#editrec #slika input[type=submit] {
+  display: none;
+}
+#editrec #slika #slikaDel input[type=submit] {
+  display: block !important;
+  box-sizing: border-box;
+  border: 3px solid #0a5c01;
+  color: #0a5c01;
+  padding: 2px 6px;
+  font-size: 1.2rem;
+  background-color: transparent;
+  cursor: pointer;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  border-radius: 25px;
+}
+
+footer {
+  display: flex;
+  margin-top: 25px;
+  flex-direction: row;
+  align-items: center;
+  background-color: #0a5c01;
+}
+footer ul {
+  display: flex;
+  box-sizing: border-box;
+  padding: 20px;
+  height: -moz-fit-content;
+  height: fit-content;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+}
+footer ul li {
+  display: flex;
+  width: -moz-fit-content;
+  width: fit-content;
+  flex-direction: column;
+  justify-content: center;
+}
+footer ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+#svi_recepti #filter {
+  margin: 20px auto;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#svi_recepti #filter input[type=text] {
+  border: 1px solid #444444;
+  text-align: center;
+  padding: 6px;
+  border-radius: 25px;
+  width: 300px;
+}
+#svi_recepti #filter select {
+  border: 1px solid #444444;
+  text-align: center;
+  padding: 6px;
+  border-radius: 25px;
+  width: 300px;
+}
+#svi_recepti #recepti {
+  padding: 25px;
+  box-sizing: border-box;
+  display: flex;
+  height: 100%;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+#svi_recepti #recepti .card_recept {
+  margin: 20px;
+  width: 22%;
+  padding: 25px;
+  background-color: white;
+  border-radius: 25px;
+}
+#svi_recepti #recepti .card_recept .recept_image {
+  height: 200px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 100%;
+}
+#svi_recepti #recepti .card_recept a {
+  color: black;
+  text-decoration: none;
+}
+#svi_recepti #recepti .card_recept a:hover {
+  cursor: pointer;
+}
+#svi_recepti #recepti .card_recept a h2 {
+  margin-bottom: 0px;
+  margin-top: 12px;
+  text-align: center;
+  font-size: 1.4rem;
+  word-wrap: break-word;
+}
+
+#editDiet, #deleteDiet {
+  width: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: 25px auto;
+}
+#editDiet input, #editDiet textarea, #deleteDiet input, #deleteDiet textarea {
+  border: 1px solid #444444;
+  width: 100%;
+  text-align: center;
+  border-radius: 25px;
+  padding: 6px;
+  box-sizing: border-box;
+  margin: 6px 0px 12px 0px;
+}
+#editDiet textarea, #deleteDiet textarea {
+  height: 300px;
+}
+#editDiet label, #deleteDiet label {
+  text-align: center;
+}
+#editDiet input[type=submit], #deleteDiet input[type=submit] {
+  width: -moz-fit-content;
+  width: fit-content;
+  box-sizing: border-box;
+  border: 3px solid #0a5c01;
+  color: #0a5c01;
+  padding: 2px 6px;
+  font-size: 1.2rem;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+#carousel table {
+  margin: 20px auto;
+  width: 80%;
+}
+#carousel table tbody tr td {
+  box-sizing: border-box;
+  padding: 15px;
+  max-width: 30%;
+  width: -moz-fit-content;
+  width: fit-content;
+  height: -moz-fit-content;
+  height: fit-content;
+  border: 1px solid #444444;
+}
+#carousel table tbody tr td img {
+  width: 100%;
+}
+#carousel form#addCarousel {
+  width: 500px;
+  margin: 20px auto;
+}
+#carousel form#addCarousel h1 {
+  text-align: center;
+}
+#carousel form#addCarousel input {
+  margin: 10px auto;
+  display: block;
+}
+#carousel form#addCarousel input[type=file] {
+  display: none;
+}
+#carousel form#addCarousel label, #carousel form#addCarousel input[type=submit] {
+  margin: 10px auto;
+  width: -moz-fit-content;
+  width: fit-content;
+  display: block;
+  box-sizing: border-box;
+  border: 3px solid #0a5c01;
+  color: #0a5c01;
+  padding: 2px 6px;
+  font-size: 1.2rem;
+  background-color: transparent;
+  cursor: pointer;
+  border-radius: 25px;
+}
+#carousel form#addCarousel input[type=text] {
+  border: 1px solid #444444;
+  text-align: center;
+  border-radius: 25px;
+}
+
+#header {
+  box-sizing: border-box;
+  padding: 20px;
+}
+#header table tr td, #header table th td {
+  width: -moz-fit-content;
+  width: fit-content;
+  height: -moz-fit-content;
+  height: fit-content;
+  border: 1px solid #444444;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+#listaNamirnica {
+  box-sizing: border-box;
+  padding: 20px;
+}
+#listaNamirnica form table tr th, #listaNamirnica form table tr td {
+  border: 1px solid #444444;
+  box-sizing: border-box;
+  padding: 20px;
+}
+#listaNamirnica form input[type=submit] {
+  box-sizing: border-box;
+  border: 3px solid #0a5c01;
+  color: #0a5c01;
+  padding: 2px 6px;
+  font-size: 1.2rem;
+  background-color: transparent;
+  cursor: pointer;
+  border-radius: 25px;
+}
+#listaNamirnica h1 {
+  margin: 10px;
+}
+#listaNamirnica #dodajNamirnicu {
+  width: -moz-fit-content;
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#listaNamirnica #dodajNamirnicu input, #listaNamirnica #dodajNamirnicu label {
+  display: block;
+  text-align: center;
+  margin-bottom: 8px;
+}
+#listaNamirnica #dodajNamirnicu input[type=text], #listaNamirnica #dodajNamirnicu input[type=number] {
+  padding: 5px;
+  box-sizing: border-box;
+  border-radius: 25px;
+  border: 1px solid #444444;
+}
+
+#admindietlist {
+  box-sizing: border-box;
+  padding: 25px;
+}
+#admindietlist table tr th, #admindietlist table tr td {
+  border: 1px solid #444444;
+  box-sizing: border-box;
+  padding: 20px;
+}
+
+#pagination {
+  display: flex;
+  margin: 10px auto;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+#pagination p {
+  box-sizing: border-box;
+  padding: 15px;
+  width: 15px;
+  height: 15px;
+  margin: 0px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+#pagination p.active {
+  color: white;
+  border-radius: 50%;
+  background-color: #444444;
+  box-sizing: border-box;
+}
+
+#adminheader {
+  width: 100%;
+}
+#adminheader ul {
+  margin: 10px auto;
+  list-style-type: none;
+  width: -moz-fit-content;
+  width: fit-content;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#adminheader ul li a {
+  box-sizing: border-box;
+  padding: 20px;
+  color: black;
+}
+
+.fa-bars {
+  position: relative;
+  display: none !important;
+  color: white;
+}
+
+#admin {
+  box-sizing: border-box;
+  padding: 25px;
+}
+
+@media screen and (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+  #registration form, #loginwrap form, #addMealWrap form {
+    width: 300px;
+  }
+  #registration form input[type=text], #loginwrap form input[type=text], #addMealWrap form input[type=text] {
+    width: 100%;
+  }
+  #dailycaloriewrap table {
+    width: 320px;
+  }
+  #dietwrapper #description {
+    width: 100%;
+  }
+  #onama {
+    flex-direction: column;
+  }
+  #onama img {
+    width: 300px;
+    margin: 20px auto;
+  }
+  #recept #naziv_recepta {
+    font-size: 1.6rem;
+  }
+  #recept h2 {
+    font-size: 1.6rem;
+  }
+  #pocetnarecept {
+    flex-direction: row;
+  }
+  #pocetnarecept #recepti_home {
+    flex-wrap: wrap;
+  }
+  #pocetnarecept #recepti_home .card_recept {
+    width: 45%;
+    margin: 10px;
+  }
+  #pocetnarecept #recepti_home .card_recept a h2 {
+    font-size: 1rem;
+  }
+  #add_recept_holder #recipe-form .form-group #recipe-name {
+    width: 95%;
+    max-width: 400px;
+  }
+  #add_recept_holder #recipe-form textarea {
+    width: 95%;
+    max-width: 600px;
+    margin: 5px auto;
+    display: block;
+  }
+  #add_recept_holder #recipe-form #ingredients-container .ingredient-group input {
+    margin: 5px;
+  }
+  #add_recept_holder #recipe-form #ingredients-container .ingredient-group span#plus {
+    margin: 5px;
+  }
+  #svi_recepti {
+    flex-direction: row;
+  }
+  #svi_recepti #recepti {
+    padding: 0px;
+    flex-wrap: wrap;
+  }
+  #svi_recepti #recepti .card_recept {
+    padding: 10px;
+    width: 43%;
+    margin: 10px;
+  }
+  #svi_recepti #recepti .card_recept a h2 {
+    font-size: 1rem;
+  }
+  #svi_recepti #filter {
+    width: 95%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto;
+  }
+  #svi_recepti #filter input, #svi_recepti #filter select {
+    width: 100%;
+    display: block;
+    margin-bottom: 20px;
+  }
+}
+@media screen and (max-width: 480px) {
+  #svi_recepti {
+    flex-direction: row;
+  }
+  #svi_recepti #recepti {
+    padding: 0px;
+    flex-wrap: wrap;
+  }
+  #svi_recepti #recepti .card_recept {
+    padding: 10px;
+    width: 95%;
+    margin: 10px;
+  }
+  #svi_recepti #recepti .card_recept a h2 {
+    font-size: 1rem;
+  }
+  footer {
+    margin: 0px;
+  }
+  footer ul {
+    flex-direction: column;
+  }
+  footer ul a {
+    padding: 10px;
+  }
+  header {
+    min-height: 50px;
+    position: relative;
+    display: flex;
+    align-self: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+  }
+  header ul {
+    display: none;
+    width: 100%;
+  }
+  header ul.d-flex {
+    flex-wrap: wrap;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  header ul.d-flex li {
+    display: block;
+    height: -moz-fit-content;
+    height: fit-content;
+    width: 100%;
+    padding: 0px;
+  }
+  header ul.d-flex li a {
+    height: -moz-fit-content;
+    height: fit-content;
+    padding: 5px;
+    font-size: 1.3rem;
+    text-align: center;
+    display: block;
+    margin: 10px auto;
+  }
+  header ul.d-flex li:has(ul) ul li a {
+    font-size: 1rem;
+    height: -moz-fit-content;
+    height: fit-content;
+    margin: 2px;
+    margin-bottom: 10px;
+  }
+  header ul.d-flex li ul {
+    flex-wrap: wrap;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: -moz-fit-content;
+    height: fit-content;
+    width: 100%;
+    background-color: transparent;
+    position: relative;
+  }
+  header ul.d-flex li ul li {
+    height: -moz-fit-content;
+    height: fit-content;
+    padding: 2px;
+    box-sizing: border-box;
+  }
+  header ul.d-flex li ul li a {
+    height: -moz-fit-content;
+    height: fit-content;
+    padding: 2px;
+    color: #ededed;
+  }
+  header ul.d-flex li ul li a:hover {
+    background-color: #0a5c01;
+  }
+  .fa-bars {
+    font-weight: 900;
+    position: absolute;
+    top: 25px;
+    left: 20px;
+    transform: translateY(-50%);
+    height: -moz-fit-content;
+    height: fit-content;
+    padding: 5px;
+    box-sizing: border-box;
+    display: block !important;
+  }
+  #pocetnarecept #recepti_home .card_recept {
+    width: 95%;
+  }
+}/*# sourceMappingURL=style.css.map */

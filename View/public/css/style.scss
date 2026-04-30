@@ -1,0 +1,1056 @@
+@import "color.scss";
+@import "mixin.scss";
+@font-face {
+    font-family:Lato;
+    src: url("../fonts/Lato-Regular.ttf");
+}
+ 
+
+*{
+    margin:0px;
+    padding:0px;
+    font-family: Lato;
+}
+
+#overlay{
+    width:100vw;
+    height:100vh;
+    background-color: hsla(104, 3%, 50%, 0.6);
+    overflow: hidden;
+    position:absolute;
+    top:0px;
+    left:0px;
+    #wrapoverlay{
+        background-color: $whitish;
+        width: fit-content;
+        padding: 40px;
+        box-sizing: border-box;
+        border-radius: 30px;
+
+    }
+    .weightchange{
+        position: absolute;
+        top:50%;
+        left:50%;
+        transform: translate(-50%, -50%);
+        h3{
+            text-align: center;
+            margin-bottom: 6px;
+        }
+        #updateWeight{
+
+            #weight{
+                width:100%;
+                border-radius: 25px;
+                border: 1px solid back;
+                height:25px;
+                border:1px solid $grayDark;
+                text-align: center;
+            }
+            #btnHolder{
+                margin-top: 12px;
+                #submit{
+                        @include brdRadius();
+                        @include btn();
+                        font-size: 1rem;
+                        margin-right:10px ;
+                    }
+                #close{
+                    @include brdRadius();
+                    @include btnRed();
+                    font-size: 1rem;
+                }
+            }
+        }
+    }
+}
+#error, #success{
+    margin:20px 0px;
+    width: 100%;
+
+    box-sizing: border-box;
+    border:2px solid $redBorder;
+    box-sizing: border-box;
+    border-radius: 20px;
+    padding:5px;
+    ul{
+        list-style-position: inside;
+        li{
+            margin-top:4px;
+        }
+    }
+}
+#success{
+    background-color: $greenLight;
+    color:$greenDark;
+}
+#error{
+    background-color: $redLight;
+    color:$red;
+}
+a#link{
+    color:$greenDark;
+    display: block;
+    text-align: center;
+    margin:5px auto;
+
+}
+body{
+    background-color: $gray !important;
+}
+html{
+    font-size: 16px;
+}
+#registration, #loginwrap, #addMealWrap{
+    h1{
+        font-size: 1.8rem;
+        margin:20px auto;
+        text-align: center;
+    }
+    form{
+        width:20%;
+        margin:auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        label{
+            margin-top: 12px;
+
+        }
+        input{
+            text-align: center;
+            margin-top: 6px;
+            border-radius: 20px;
+            padding:5px;
+            box-sizing: border-box;
+            border:1px solid gray;
+            width:100%;
+
+        }
+        #holdButtons{
+            a{
+                display: block;
+                text-align: center;
+                margin-top: 10px;
+            }
+            input{
+                margin-top: 10px;
+                @include btn();
+            }
+        }
+        input[type="submit"]{
+            margin-top: 10px;
+            @include btn();
+        }
+    }
+}
+
+#dailycaloriewrap{
+    #chart{
+        text-align: center;
+    }
+    h1,h2{
+        font-size: 1.8rem;
+        margin:20px auto;
+        text-align: center;
+    }
+    h2{
+        font-size: 1.2rem;
+
+    }
+    p{
+        text-align: center;
+        font-size: 1.2rem;
+    }
+
+    table{
+        margin:0px auto;
+        border:1px solid $grayDark;
+        border-radius: 20px 20px 0px 0px;
+        overflow: hidden;
+        thead{
+            color:$greenDark;
+        
+            background-color: $greenLight;}
+        thead,tbody{
+
+
+            border:1px solid $grayDark;
+            width: fit-content;
+            tr{
+                border-radius: 20px;
+            
+                border-radius: 20px 0px 0px 20px;
+ 
+            
+                width: fit-content;
+                border:1px solid $grayDark;
+                padding: 5px;
+                box-sizing: border-box;
+                th{
+                    border-radius: 20px;
+            
+                    width: fit-content;
+                    border:1px solid $grayDark;
+                    padding: 5px;
+                    box-sizing: border-box;  
+                    text-align: center;
+                }
+                td{
+                    
+ 
+                        width: fit-content;
+                        border:1px solid $grayDark;
+                        padding: 5px;
+                        box-sizing: border-box;  
+                        text-align: center;
+       
+                }
+            }  
+        }
+    }
+}
+
+#dietwrapper{
+
+    box-sizing: border-box;
+    padding: 30px;
+    h1{
+        font-size: 1.5rem;
+        color:$greenDark;
+        text-decoration: underline;
+        margin :25px 0px;
+    }
+    h1#title{
+        font-size: 2.4rem;
+    }
+    #description{
+        box-sizing: border-box;
+        padding: 20px;
+        border-radius: 20px;
+        width: 50%;
+        background-color: $greenLight;
+        p{
+            margin:10px;
+
+        }
+    }
+
+    ul{
+
+        list-style-type:circle;
+        li{
+            margin-top: 4px;
+            font-size: 1.2rem;
+
+            list-style-type: disc;
+            
+        }
+
+    }
+    form#zapocni_dijetu{
+        input[type="submit"]{
+            font-size: 1.3rem;
+            margin:20px 0px;
+            border:0px transparent;
+            border-radius: 20px;
+            box-sizing: border-box;
+            padding:20px;
+            color:$greenLight;
+            background-color: $greenDark;
+        }
+    }
+    form#obustavi_dijetu{
+        input[type="submit"]{
+            font-size: 1.3rem;
+            margin:20px 0px;
+            border:0px transparent;
+            border-radius: 20px;
+            box-sizing: border-box;
+            padding:20px;
+            color:$gray;
+            background-color:$red;
+        }
+    }
+
+}
+.bar {
+    fill: steelblue;
+}
+
+.bar:hover {
+    fill: orange;
+}
+
+.axis text {
+    font-size: 12px;
+}
+
+//Nije odradjeno
+#userProfile{
+
+    box-sizing: border-box;
+    padding: 30px;
+    h1{
+        color:$greenDark;
+        text-decoration: underline;
+
+    }
+    #weeklyCalorie{
+        width:80%;
+        margin:30px auto;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        #col{
+            display: flex;
+            flex-direction: column-reverse;
+            text-align: center;
+
+
+
+        }
+    }
+
+    #weight{
+        margin:30px auto;
+        width:80%;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        #current{
+            background-color: $greenLight;
+            color:$greenDark;
+            width: 362px;
+            height:362px;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            justify-content: space-evenly;
+            h2{
+                font-size: 1.5rem;
+            }
+            p{
+                font-size: 1.3rem;
+            }
+            border-radius: 30px;
+        }
+        #chart{
+ 
+            padding: 28px;
+            border-radius: 30px;
+            border:2px solid $greenDark
+
+
+        }
+    }
+    #images{
+        width:40%;
+        height: max-content;
+        border: 1px solid $grayDark;
+        border-radius: 25px;
+        padding: 10px;
+        box-sizing: border-box;
+        h1#image_title{
+            text-align: center;
+            padding:10px;
+            box-sizing: border-box;
+            width:100%;
+            border-bottom: 1px solid $grayDark;
+            text-decoration: none;
+
+        }
+        #image{
+            height: fit-content;
+            width: 100%;
+            display: flex;
+            align-items:flex-start;
+            overflow: hidden;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+                img{
+                    flex: 1 1 30%; /* Adjust the percentage to fit your layout needs */
+                    max-width: 30%; /* Ensure images don't overflow */
+                    height: auto; /* Maintain aspect ratio */
+                    box-sizing: border-box; /* Include padding and border in element's total width and height */
+                    margin: 5px; /* Optional: add margin for spacing between images */
+                }
+
+        }
+
+    }
+}
+
+#carouselExampleAutoplaying{
+    .carousel-inner{
+        max-height:600px;
+        height:fit-content
+    }
+}
+
+#onama{
+    box-sizing: border-box;
+    padding: 30px 30px 0px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    #onamatekst{
+        h2{
+            font-size:2.4rem;
+        }
+    }
+}
+
+#recept{
+    padding:2rem;
+    box-sizing: border-box;
+    .slika{
+        background-position: center;
+    }
+    #naziv_recepta{
+        margin:1rem 0px;
+        font-size: 3rem;
+        width: fit-content;
+        border-bottom: 3px solid black;
+    }
+    h2{
+        margin:1rem 0px;
+        font-size: 2rem;
+    }
+    #datum{
+        color:$grayDark;
+        font-size: 1.2rem;
+    }
+    ul{
+        box-sizing: border-box;
+        padding:0px 3rem;
+        li{
+            font-size: 1.6rem;
+        }
+    }
+    #opis{
+        font-size: 1.6rem;
+    }
+}
+#pocetnarecept{
+    h1{
+        text-align: center;
+        padding:25px;
+    }
+    #recepti_home {
+        padding: 25px;
+        box-sizing: border-box;
+        display: flex;
+        height:100%;
+        justify-content: space-between;
+        align-items: center;
+        .card_recept{
+     
+            width:18%;
+            padding:25px;
+            background-color: white;
+            border-radius: 25px;
+            .recept_image{
+                height:200px;
+                background-size: cover;
+                background-repeat: no-repeat;
+                background-position: center;
+
+                width:100%;
+            }
+            a{
+                color:black;
+                text-decoration: none;
+                &:hover{
+                    cursor:pointer;
+                }
+                h2{
+                    margin-bottom: 0px;
+                    margin-top: 5px;
+                    text-align: center;
+                    font-size: 1.4rem;
+                    word-wrap:break-word;
+                }
+            }
+
+        }
+    }
+}
+//nije uradjeno
+header{
+    width:100%;
+    padding:0px 25px;
+    box-sizing: border-box;
+    height:fit-content;
+    background-color: $greenDark;
+    ul{
+        list-style-type: none;
+        margin-bottom:0px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: fit-content;
+ height:50px;
+
+        height:fit-content;
+        box-sizing: border-box;
+        padding:0px 10px;
+
+        li{
+            display: block;
+            width: fit-content;
+            position: relative;
+            height:100%;
+            width:100%;
+            flex:1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding:20px 10px;
+            box-sizing: border-box;
+            height:70px;
+
+            a{            flex:1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+ 
+                height:100%;
+               padding: 0px 30px;
+                box-sizing: border-box;
+                text-decoration: none;
+                color:$gray;
+                       height:50px;
+                box-sizing: border-box;
+ 
+                img{
+                    width:auto;
+                    height:50px;
+                }
+            }
+            ul{
+                width:100%;
+                z-index: 5;
+                display: none;
+                position:absolute;
+                top:100%;
+                left:50%;
+                transform: translateX(-50%);
+                background-color: white;
+                border-radius: 0px  0px 20px 20px;
+                flex-direction: column;
+                padding:0px;
+                justify-content: center;
+                align-items: center;
+                overflow:hidden;
+                li{
+                    display: block;
+                    &:hover{
+                        background-color: #f2f2f2;
+                    }
+                   a{
+                    text-align: center;
+                    text-wrap:wrap;
+                    padding:10px 0px;
+                    width:100%;
+                    color:$grayDark;
+                    display: flex;
+                    text-wrap:wrap;
+                   
+                    
+                }
+                }
+            }
+        }
+    }
+}
+
+#add_recept_holder{
+    height:fit-content;
+    width:100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    form{
+        textarea{
+            width:100%;
+            height:200px;
+            padding:20px;
+            box-sizing: border-box;
+            @include brdRadius;
+        }
+        width:700px;
+        label{
+            display: block;
+            text-align: center;
+
+            margin-bottom:6px;
+        }
+        input[type=text], input[type=number]{
+            display: block;
+            margin:9px auto;
+            @include brdRadius;
+            padding:5px;
+            box-sizing: border-box;
+            text-align: center;
+            border:1px solid $grayDark;
+        }
+
+        #controlSlikaSub{
+            display: flex;
+            justify-content: space-evenly;
+            margin-top:12px;
+                #submitSlika, input[type=submit]{
+                    @include btn;
+                    @include brdRadius;
+                    width:fit-content;
+                    background-color: transparent;
+                    display: block;
+                }
+                input[type=file]{
+                display: none;
+                }
+        }
+
+        #recipe-name{
+            width:400px;
+        }
+        #ingredients-container{
+            label{
+                display: block;
+                text-align: center;
+    
+                margin-bottom:6px;
+            }
+            .ingredient-group{
+                display: flex;
+                align-items: center;
+                justify-content: space-evenly;
+                input{
+                    display: block;
+                    width:40%;
+                    margin:9px auto;
+                }
+                flex-direction: row;
+                span,p{
+                    display: block;
+                
+                    cursor:pointer;
+                }
+            }
+
+        }
+    }
+
+
+}
+
+#editrec{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width:100%;
+    justify-content: center;
+    #controlSlikaSub{
+        #slika{
+            input[type=file]{
+                display: none !important;
+            }
+
+        }
+    }
+    .form-group, form{
+        h1{
+            margin-bottom: 12px;
+        }
+        width:450px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        table{
+            tr{
+                display: flex;
+                justify-content: space-evenly;
+                align-items: center;
+                flex-direction: row;
+                td{
+                    margin:3px 6px;
+                }
+            }
+        }
+        form{
+            width:fit-content;
+        }
+        input[type=text], input[type=number], textarea{
+            text-align: center;
+            margin-top: 6px;
+            margin-bottom: 12px;
+            border-radius: 25px;
+            padding: 6px;
+            box-sizing: border-box;
+            border: 1px solid $grayDark;
+            
+        }
+        input[type=submit]{
+            @include btn();
+            margin-top: 6px;
+            margin-bottom: 12px;
+            @include brdRadius;
+        }
+
+
+    }
+    #slika{
+        #submitSlika{
+            @include btn();
+            margin-top: 6px;
+            margin-bottom: 12px;
+            @include brdRadius;
+        }
+        input[type=submit]{
+            display:none;
+        }
+        #slikaDel{
+            input[type=submit]{
+                display: block !important;
+                @include btn();
+                margin-top: 6px;
+                margin-bottom: 12px;
+                @include brdRadius;
+            }
+
+        }
+    }
+}
+ 
+footer{
+    display: flex;
+    margin-top: 25px;
+    flex-direction: row;
+    align-items: center;
+    background-color: $greenDark;
+    
+    ul{display: flex;
+        box-sizing: border-box;
+        padding:20px;
+        height:fit-content;
+        flex-direction: row;
+        justify-content: space-evenly;
+        align-items: center;
+        width:100%;
+        li{
+            display: flex;
+            width:fit-content;
+            flex-direction: column;
+            justify-content: center;
+            a{
+                color:white;
+                text-decoration: none;
+            }
+        }
+    }
+}
+
+ #svi_recepti{
+    #filter{
+        margin:20px auto;
+        width:50%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        input[type=text]{
+            border:1px solid $grayDark;
+            text-align: center;
+            padding:6px
+            ;@include brdRadius;
+            width:300px;
+        }
+        select{
+            border:1px solid $grayDark;
+            text-align: center;
+            padding:6px 
+            ;@include brdRadius;
+            width:300px;
+        }
+    }
+    #recepti {
+        padding: 25px;
+        box-sizing: border-box;
+        display: flex;
+        height:100%;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        .card_recept{
+            margin:20px;
+     
+            width:22%;
+        
+            padding:25px;
+            background-color: white;
+            border-radius: 25px;
+            .recept_image{
+                height:200px;
+                background-size: cover;
+                background-repeat: no-repeat;
+                background-position: center;
+
+                width:100%;
+            }
+            a{
+                color:black;
+                text-decoration: none;
+                &:hover{
+                    cursor:pointer;
+                }
+                h2{
+                    margin-bottom: 0px;
+                    margin-top: 12px;
+                    text-align: center;
+                    font-size: 1.4rem;
+                    word-wrap:break-word;
+                }
+            }
+
+        }
+    }
+
+ }
+
+ #editDiet, #deleteDiet{
+    width:600px;
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin:25px auto;
+    input, textarea{
+        border:1px solid $grayDark;
+        width:100%;
+        text-align: center;
+       @include brdRadius;
+       padding:6px;
+       box-sizing: border-box;
+       margin:6px 0px 12px 0px; 
+    }
+    textarea{
+        height: 300px;
+    }
+    label{
+        text-align: center;
+    }
+    input[type=submit]{
+        width:fit-content;
+        @include btn;
+    }
+ }
+
+ #carousel{
+    table{
+        margin:20px auto;
+        width:80%;
+        tbody{
+            tr{
+                td{
+                    box-sizing: border-box;
+                    padding:15px;
+                    max-width:30%;
+                    width:fit-content;
+                    height:fit-content;
+                    border:1px solid $grayDark;
+                    img{
+                        width:100%;
+                    }
+        
+                }
+            }
+        }
+
+    }
+    form#addCarousel{
+        width:500px;
+        margin:20px auto;
+        h1{
+            text-align: center;
+        }
+        input{
+            margin:10px auto;
+            display: block;
+        }
+        input[type=file]{
+            display: none;
+        }
+        label, input[type=submit]{
+            margin:10px auto;
+            width:fit-content;
+            display: block;
+            @include btn;
+            @include brdRadius;
+        }
+        input[type=text]{
+            border:1px solid $grayDark;
+            text-align: center;
+            @include brdRadius;
+        }
+    }
+
+ }
+
+
+ #header{
+    box-sizing: border-box;
+    padding:20px;
+    table{
+        tr,th{
+            td{width:fit-content;
+                height:fit-content;
+                border:1px solid $grayDark;
+                padding:8px;
+                box-sizing: border-box;
+            }
+        }
+    }
+ }
+
+ #listaNamirnica{
+    box-sizing: border-box;
+    padding:20px;
+    form{
+        table{
+            tr{
+                th,td{
+                    border:1px solid $grayDark;
+                    box-sizing: border-box;
+                    padding:20px;
+                }
+            }
+        }
+        input[type=submit]{
+            @include btn;
+            @include brdRadius;
+        }
+    }
+    h1{
+        margin:10px;
+    }
+    #dodajNamirnicu{
+        width:fit-content;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        input,label{
+            display: block;
+            text-align: center;
+            margin-bottom: 8px;
+        }
+        input[type=text], input[type=number]{
+            padding:5px;
+            box-sizing: border-box;
+            @include brdRadius;
+            border:1px solid $grayDark;
+        }
+    }
+}
+
+
+#admindietlist{
+    box-sizing: border-box;
+    padding:25px;
+    table{
+        tr{
+            th,td{
+                border:1px solid $grayDark;
+                box-sizing: border-box;
+                padding:20px;
+            }
+        }
+    }
+}
+
+
+
+
+
+
+#pagination{
+    display: flex;
+    margin:10px auto;
+
+    width:fit-content;
+    p{
+        box-sizing: border-box;
+        padding:15px;
+        width:15px;
+        height:15px;
+        margin:0px 5px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor:pointer;
+        &.active{
+            color:white;
+            border-radius: 50%;
+            background-color: $grayDark;
+            
+            box-sizing: border-box;
+            
+        }
+    }
+}
+
+
+
+#adminheader{
+    width:100%;
+    ul{
+        margin:10px auto;
+        list-style-type: none;
+        width:fit-content;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        li{
+            a{
+                box-sizing: border-box;
+                padding:20px;
+                color:black;
+            }
+        }
+    }
+}
+
+
+
+
+.fa-bars{
+    position: relative;
+    display: none !important;
+    color:white;
+}
+
+#admin{
+    box-sizing: border-box;
+    padding:25px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ @import "responsive.scss";

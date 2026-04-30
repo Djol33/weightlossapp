@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dodaj Novu Sliku U Carousel</title>
+    <link rel="stylesheet" href="View/public/css/style.css" type="text/css"/>
+</head>
+<body>
+    <div id="adminform">
+    <form id="carouseladd" method="POST" action="AdminMainCarousel" enctype="multipart/form-data">
+        
+        <input type="file" name="slika" id="slika"/>
+        <label for="href">Dodajte URL adresu objave</label>
+        <input type="text" name="href" id="href"/>
+        <label for="href">Dodajte Alt atribut</label>
+        <input type="text" name="alt" id="alt"/>
+        <input type="submit" value="POTVRDI"/>
+    </form>
+    </div>
+    <script src="View\public\js\header.js" type="application/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dodaj Recept</title>
+  <link rel="stylesheet" type="text/css" href="View/public/css/style.css" />
+  <link rel="icon" type="image/x-icon" href="View/public/images/index/logomini3.png">
+
+
+</head>
+<body>
+<h1 style="text-align: center; margin:10px auto">Dodaj Recept</h1>
+<div id="add_recept_holder">
+  <form id="recipe-form" method="POST" action="dodajrecept" enctype="multipart/form-data">
+    <div class="form-group">
+      <label for="recipe-name">Naziv recepta:</label>
+      <input type="text" id="recipe-name" name="recipe_name" required>
+    </div>
+
+    <div class="form-group" id="ingredients-container">
+      <label>Namirnice i količina:</label>
+      <div class="ingredient-group">
+        <input type="text" list="listahrane" name="ingredients[]" placeholder="Namirnica" required>
+        <input type="number" name="quantities[]" placeholder="Količina" required>
+        <datalist id="listahrane">
+
+        </datalist>
+        <span id="plus">+</span>
+      </div>
+    </div>
+
+
+    <div class="form-group">
+      <label for="recipe-description">Opis:</label>
+      <textarea id="recipe-description" name="recipe_description" required></textarea>
+    </div>
+    <div id="controlSlikaSub">
+
+      <input type="file" name="banner" id="banner"/>
+      <label for="banner" id="submitSlika">Dodaj Sliku</label>
+      <input type="submit" value="Potvrdi">
+    </div>
+
+
+  </form>
+
+
+</div>
+
+  <script src="View\public\js\dodajrecept.js" type="application/javascript"></script>
+
+  <script src="View\public\js\recepthrana.js" type="application/javascript"></script>
+  <script src="View\public\js\header.js" type="application/javascript"></script>
+</body>
+</html>

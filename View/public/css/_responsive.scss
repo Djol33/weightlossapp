@@ -1,0 +1,238 @@
+@media screen and (max-width:768px) {
+    html{
+        font-size: 14px;
+    }
+    #registration, #loginwrap, #addMealWrap{
+        form{
+            width:300px;
+            input[type=text]{
+                width:100%;
+            }
+        }
+    }
+    #dailycaloriewrap{
+        table{
+            width:320px;
+        }
+    }
+    #dietwrapper{
+
+    
+        #description{
+            width:100%;
+        }
+    }
+    #onama{
+        flex-direction: column;
+        img{
+            width:300px;
+            margin:20px auto;
+        }
+    }
+    #recept{
+        #naziv_recepta{
+            font-size: 1.6rem;
+        }
+        h2{
+            font-size: 1.6rem;
+        }
+    }
+    #pocetnarecept{
+        flex-direction: row;
+        #recepti_home{
+            flex-wrap: wrap;
+            .card_recept{
+                width:45%;
+                margin:10px;
+                a{
+                    h2{
+                        font-size: 1rem;
+                    }
+                }
+            }
+        }
+
+    }
+    #add_recept_holder{
+        #recipe-form{
+            .form-group{
+                #recipe-name{
+                    width:95%;
+                    max-width: 400px;
+                    
+                }
+            }
+            textarea{
+                width:95%;
+                max-width: 600px;
+                margin:5px auto;
+                display: block;
+            }
+            #ingredients-container{
+                .ingredient-group{
+                    input{
+                        margin:5px;
+                    }
+                    span#plus{
+                        margin:5px;
+                    }
+                }
+            }
+
+        }
+    }
+    #svi_recepti{
+        flex-direction: row;
+        #recepti{
+            padding:0px;
+            flex-wrap: wrap;
+            .card_recept{
+                padding:10px;
+                width:43%;
+                margin:10px;
+                a{
+                    h2{
+                        font-size: 1rem;
+                    }
+                }
+            }
+        }
+        #filter{
+            width:95%;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin:10px auto;
+            input, select{
+                width:100%;
+                display: block;
+                margin-bottom: 20px;
+            }
+        }
+    }
+
+}
+
+@media  screen and (max-width:480px) {
+    #svi_recepti{
+        flex-direction: row;
+        #recepti{
+            padding:0px;
+            flex-wrap: wrap;
+            .card_recept{
+                padding:10px;
+                width:95%;
+                margin:10px;
+                a{
+                    h2{
+                        font-size: 1rem;
+                    }
+                }
+            }
+        }
+         
+    }
+    footer{
+        margin:0px;
+        ul{
+            a{padding:10px;}
+            flex-direction: column;
+        }
+
+    }
+  header{
+    min-height: 50px;
+    position:relative;
+    display: flex;
+    align-self: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+        ul{
+            display: none;
+            width:100%;
+            &.d-flex{
+                flex-wrap: wrap;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                li{display: block;
+                    height: fit-content;
+                    width:100%;
+                    padding:0px;
+                     
+                        a{
+                            height: fit-content;
+                            padding:5px;
+                            font-size: 1.3rem;
+                            text-align: center;
+                            display: block;
+                            margin:10px auto;
+                        }
+                        &:has(ul){
+                            
+                            ul li a{
+                                font-size: 1rem;
+                                height:fit-content;
+                                margin:2px;
+                            margin-bottom:10px
+                            }
+                        }
+                        ul{
+                            flex-wrap: wrap;
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        justify-content: center;
+                            height:fit-content;
+                            width:100%;
+                            background-color: transparent;
+                            position: relative;
+                            li{
+                                height: fit-content;
+                                padding:2px;
+                                box-sizing: border-box;
+
+                               
+                                a{
+                                    &:hover{
+                                        background-color: $greenDark;
+                                    }
+                                    height:fit-content;
+                                    padding:2px;
+                                    color:$gray;
+                                }
+                            }
+                        }
+                }
+            }
+        }
+            
+        }
+        .fa-bars{
+            font-weight: 900;
+            position: absolute;
+            top:25px;
+            left:20px;
+            transform: translateY(-50%);
+
+        
+            height:fit-content
+            ;
+            padding:5px;
+            box-sizing: border-box;
+            display: block !important;
+        }
+
+
+        #pocetnarecept{
+            #recepti_home{
+                .card_recept{
+                    width:95%;
+                }
+            }
+        }
+      
+    } 
+    
+ 
